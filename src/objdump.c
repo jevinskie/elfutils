@@ -37,6 +37,8 @@
 #include <printversion.h>
 #include "../libebl/libeblP.h"
 
+#include "fputc_unlocked.h"
+
 
 /* Name and version of program.  */
 ARGP_PROGRAM_VERSION_HOOK_DEF = print_version;

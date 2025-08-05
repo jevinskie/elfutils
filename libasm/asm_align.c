@@ -37,6 +37,8 @@
 #include <libasmP.h>
 #include <system.h>
 
+#include "fputc_unlocked.h"
+
 
 int
 asm_align (AsmScn_t *asmscn, GElf_Word value)

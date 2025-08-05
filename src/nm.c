@@ -32,6 +32,7 @@
 #include <libdw.h>
 #include <locale.h>
 #include <obstack.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdbool.h>
 #include <stdio.h>

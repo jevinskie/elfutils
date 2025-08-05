@@ -42,6 +42,8 @@
 #include <system.h>
 #include <printversion.h>
 
+#include "posix_fallocate.h"
+
 #ifndef MAP_POPULATE
 # define MAP_POPULATE 0
 #endif

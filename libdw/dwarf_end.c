@@ -31,6 +31,7 @@
 # include <config.h>
 #endif
 
+#include "search-gnu.h"
 #include <search.h>
 #include <stdlib.h>
 #include <assert.h>

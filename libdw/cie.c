@@ -33,6 +33,7 @@
 #include "cfi.h"
 #include "encoded-value.h"
 #include <assert.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdlib.h>
 

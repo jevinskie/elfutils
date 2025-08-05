@@ -32,6 +32,7 @@
 
 #include "libdwflP.h"
 #include "cfi.h"
+#include "search-gnu.h"
 #include <search.h>
 
 static void

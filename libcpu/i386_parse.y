@@ -37,6 +37,7 @@
 #include <inttypes.h>
 #include <math.h>
 #include <obstack.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdbool.h>
 #include <stdio.h>
@@ -45,6 +46,8 @@
 
 #include <libeu.h>
 #include <system.h>
+
+#include "fputc_unlocked.h"
 
 #include "i386_mne.h"
 

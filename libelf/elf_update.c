@@ -36,6 +36,7 @@
 #include <sys/stat.h>
 
 #include "libelfP.h"
+#include "posix_fallocate.h"
 
 
 static int64_t

@@ -33,6 +33,7 @@
 #endif
 
 #include <assert.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stddef.h>
 #include <stdlib.h>

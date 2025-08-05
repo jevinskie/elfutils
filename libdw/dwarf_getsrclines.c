@@ -33,6 +33,7 @@
 #include <assert.h>
 #include <stdlib.h>
 #include <string.h>
+#include "search-gnu.h"
 #include <search.h>
 
 #include "dwarf.h"

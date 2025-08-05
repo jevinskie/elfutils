@@ -34,6 +34,7 @@
 #include "libelfP.h"
 
 #include <limits.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdlib.h>
 #include <string.h>

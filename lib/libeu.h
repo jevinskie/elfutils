@@ -32,6 +32,16 @@
 #include <stddef.h>
 #include <stdint.h>
 
+#ifdef __APPLE__
+#include <stdlib.h>
+#define program_invocation_short_name getprogname()
+#include <string.h>
+static char * strchrnul(const char *string, int chr) {
+  char *s = strchr(string, chr);
+  return s ? s : (char *)string + strlen(string);
+}
+#endif
+
 extern void *xmalloc (size_t) __attribute__ ((__malloc__));
 extern void *xcalloc (size_t, size_t) __attribute__ ((__malloc__));
 extern void *xrealloc (void *, size_t) __attribute__ ((__malloc__));

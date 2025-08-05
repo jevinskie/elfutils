@@ -33,6 +33,7 @@
 #include "libdwflP.h"
 #include "libdwP.h"
 #include "memory-access.h"
+#include "search-gnu.h"
 #include <search.h>
 
 

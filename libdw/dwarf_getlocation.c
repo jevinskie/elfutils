@@ -31,6 +31,7 @@
 #endif
 
 #include <dwarf.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdlib.h>
 #include <assert.h>

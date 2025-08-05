@@ -35,6 +35,9 @@
 #include <libdw.h>
 #include <dwarf.h>
 
+#ifdef __APPLE__
+#include <libgen.h>
+#endif
 
 /* Known location expressions already decoded.  */
 struct loc_s

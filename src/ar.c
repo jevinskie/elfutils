@@ -26,6 +26,7 @@
 #include <gelf.h>
 #include <limits.h>
 #include <locale.h>
+#include "search-gnu.h"
 #include <search.h>
 #include <stdbool.h>
 #include <stdlib.h>

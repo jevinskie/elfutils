@@ -57,6 +57,8 @@
 
 #include "../libdw/known-dwarf.h"
 
+#include "fputc_unlocked.h"
+
 #ifdef __linux__
 #define CORE_SIGILL  SIGILL
 #define CORE_SIGBUS  SIGBUS

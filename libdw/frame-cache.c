@@ -32,6 +32,7 @@
 
 #include "libebl.h"
 #include "cfi.h"
+#include "search-gnu.h"
 #include <search.h>
 #include <stdlib.h>
 

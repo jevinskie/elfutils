@@ -58,8 +58,12 @@
 #define _(Str) dgettext ("elfutils", Str)
 
 /* Compiler-specific definitions.  */
+#ifndef __APPLE__
 #define strong_alias(name, aliasname) \
   extern __typeof (name) aliasname __attribute__ ((alias (#name)));
+#else
+#define strong_alias(name, aliasname)
+#endif
 
 #ifdef __i386__
 # define internal_function __attribute__ ((regparm (3), stdcall))
@@ -163,8 +167,12 @@ asm (".section predict_data, \"aw\"; .previous\n"
 # define INTUSE(name) _INTUSE(name)
 # define _INTUSE(name) __##name##_internal
 # define INTDEF(name) _INTDEF(name)
+#ifndef __APPLE__
 # define _INTDEF(name) \
   extern __typeof__ (name) __##name##_internal __attribute__ ((alias (#name)));
+#else
+# define _INTDEF(name)
+#endif
 # define INTDECL(name) _INTDECL(name)
 # define _INTDECL(name) \
   extern __typeof__ (name) __##name##_internal attribute_hidden;
